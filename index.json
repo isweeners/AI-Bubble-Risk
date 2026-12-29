@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "timezone": "America/Los_Angeles",
+  "horizon": "12–24 month",
+  "observations": [
+    {
+      "date": "2026-11-21", "score": 5.00, "change": null, "confidence": "Reference", "status": "Baseline",
+      "summary": "Agreed reference anchor for the subjective stability index.",
+      "details": "No empirical calibration or claim of a 50% probability; all subsequent score changes are relative to this agreed starting reference.", "sources": []
+    },
+    {
+      "date": "2026-11-24", "score": 4.88, "change": -0.12, "confidence": "Moderate", "status": "Recovered · ledger",
+      "summary": "Margin pressure, fragile sentiment and tighter policy expectations slightly increased collapse risk.",
+      "details": "Verified in the saved ledger and detailed archive. Valuations 0; earnings −1 (−0.0500); infrastructure 0; sentiment −1 (−0.0375); macro −1 (−0.0375); historical parallels 0. Net −0.1250; 5.00 → 4.875 → 4.88. Strong diversified Analog Devices results provided counterevidence. A normal correction or prolonged sector-specific deleveraging remained plausible.",
+      "sources": [
+        {"label": "Reuters — markets, Nov 24", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-24/"},
+        {"label": "Reuters — HPE, Nov 24", "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/"},
+        {"label": "Analog Devices — SEC filing, Nov 24", "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm"},
+        {"label": "Federal Reserve — financial stability report, Nov 13", "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"},
+        {"label": "PIMCO — AI credit, Nov 16", "url": "https://www.pimco.com/gb/en/insights/the-credit-market-lens-in-a-slower-ai-buildout-who-captures-the-scarcity-premium"}
+      ]
+    },
+    {
+      "date": "2026-11-29", "score": 4.79, "change": -0.09, "confidence": "Moderate", "status": "Recovered · ledger",
+      "summary": "Tighter infrastructure financing outweighed strong hardware demand and recovering equities.",
+      "details": "Verified in the saved tracker. Valuations 0; earnings +1 (+0.0500); infrastructure −2 (−0.1000); sentiment −1 (−0.0375); macro and historical parallels 0. Net −0.0875; 4.88 → 4.7925 → 4.79. Wider credit spreads and financing delays were cited; Dell orders and an equity rebound were counterevidence. Direct source URLs for this review are not recovered.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-06", "score": 4.75, "change": -0.04, "confidence": "Not recovered", "status": "Provisional · recovered",
+      "summary": "Previously reported weekly score, recovered from prior review history.",
+      "details": "The original detailed review, ratings and source URLs were not recovered from the stale saved ledger. Displayed change calculated from the recovered preceding observation; not a reconstructed original scoring calculation.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-13", "score": 4.71, "change": -0.04, "confidence": "Not recovered", "status": "Provisional · recovered",
+      "summary": "Previously reported weekly score, recovered from prior review history.",
+      "details": "Original review details, dimension ratings and source URLs are missing. Displayed change is derived from consecutive reported scores.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-20", "score": 4.66, "change": -0.05, "confidence": "Not recovered", "status": "Provisional · recovered",
+      "summary": "Previously reported weekly score, confirmed as the prior reading in the December 27 review.",
+      "details": "Original review details, dimension ratings and source URLs are missing. Displayed change is derived from consecutive reported scores.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-27", "score": 4.64, "change": -0.02, "confidence": "Moderate-low", "status": "Provisional · corrected",
+      "summary": "Risk increased marginally: growth-to-value rotation and infrastructure financing pressure offset improving valuations and early adoption signals.",
+      "details": "Recovered from the official scheduled review result. Ratings: +1, +1, −1, −1, −1, 0. Net −0.0250; 4.66 − 0.025 = 4.635 → 4.64. Supersedes preliminary 4.62. The prior December readings remain provisional. The original report cited the Financial Times (Dec 27), Citadel Securities and MarketWatch (Dec 21), and Andra Markets (Dec 25), but direct URLs were not retained.",
+      "sources": []
+    }
+  ],
+  "assessment": {
+    "date": "2026-12-27",
+    "status": "Provisional",
+    "priorScore": 4.66,
+    "rawDelta": -0.025,
+    "summary": "Relative collapse risk increased marginally. A rotation away from growth shares, financing pressure and restrictive macroeconomic conditions outweighed improving valuations and commercial AI adoption. A telecom-style infrastructure bust remains a material scenario, not an imminent or established outcome.",
+    "confidence": "Moderate-low. This is the corrected December 27 calculation, based on a provisional prior score. Primary filings, audited AI profitability and comparable credit spreads were not independently verified in that review; exact report source URLs were not recovered. The two-decimal index is bookkeeping precision, not predictive accuracy.",
+    "dimensions": [
+      {"name": "Valuations", "weight": 20, "rating": 1, "contribution": 0.05, "rationale": "Reported AI infrastructure forward P/E of 18.3× versus 21.2× historical average; evidence of improving valuation discipline, not a comprehensive sector valuation."},
+      {"name": "Earnings and monetization", "weight": 20, "rating": 1, "contribution": 0.05, "rationale": "Reported projections of 12% commercial AI spending growth and firmer GPU rental rates provide tentative demand evidence, not finalized earnings."},
+      {"name": "AI infrastructure spending", "weight": 20, "rating": -1, "contribution": -0.05, "rationale": "Reported secondary-market selling interest and capital-intensive expansion increase financing concerns; expressions of interest are not completed trades."},
+      {"name": "Market sentiment", "weight": 15, "rating": -1, "contribution": -0.0375, "rationale": "Reported value-stock gain of 21.8% versus growth-stock decline of 4.5% suggests pronounced rotation away from long-duration growth."},
+      {"name": "Economic conditions", "weight": 15, "rating": -1, "contribution": -0.0375, "rationale": "Persistent inflation and expectations of further rate increases weigh on financing costs and growth valuations."},
+      {"name": "Historical parallels", "weight": 10, "rating": 0, "contribution": 0, "rationale": "Telecom overbuild remains a useful comparison, while established profitable firms and genuine demand are meaningful differences. No separate incremental adjustment."}
+    ],
+    "developments": [
+      {"name":"Growth-to-value rotation","direction":"Worsening","summary":"The Dec 27 review cited Financial Times reporting of a 26.3 percentage-point divergence between value (+21.8%) and growth (−4.5%) stocks. Reported figure; exact article link not recovered.","sources":[]},
+      {"name":"Forward valuations","direction":"Improving","summary":"The Dec 21 reported analysis put AI infrastructure forward earnings multiples at 18.3× versus a historical 21.2×. This is a reported subset comparison, not a market-wide valuation measure.","sources":[]},
+      {"name":"Commercial adoption","direction":"Improving","summary":"The report cited projected December AI spending growth of 12% and firmer GPU rental rates. Forecast demand does not guarantee profitability.","sources":[]},
+      {"name":"Secondary-market financing","direction":"Worsening","summary":"The Dec 25 cited research reported roughly 30 prospective sellers per OpenAI-share buyer and a valuation below its fundraising target. Indications are not confirmed completed transactions.","sources":[]},
+      {"name":"Rates and inflation","direction":"Worsening","summary":"Restrictive rate expectations and persistent inflation raise hurdle rates for long-duration and debt-heavy projects.","sources":[]},
+      {"name":"Profitability and utilization","direction":"Evidence gap","summary":"Fresh audited AI profit contribution, consistent utilization metrics and comparable issuer credit spreads were not independently verified. Missing evidence is not automatically negative.","sources":[]}
+    ],
+    "watch": ["Hyperscaler capex revisions versus free cash flow and measurable AI revenue", "GPU rental rates, utilization and cancellations", "AI infrastructure credit spreads, issuance and refinancing terms", "Forward valuations, earnings revisions, equity-market breadth and concentration", "Rates, inflation, liquidity and independent evidence of investment returns"]
+  },
+  "dailyLog": [
+    {
+      "date":"2026-11-28","direction":"No new evidence","confidence":"Moderate",
+      "summary":"Saved daily log: no material new trading-session or issuer-filing evidence on Nov 28. The latest session was Nov 27.",
+      "details":"A broad equity and semiconductor rebound was counterevidence to immediate contagion. Financing concerns persisted; Nvidia's Nov 17 earnings demonstrated supplier demand but did not establish customer returns. Prior macro/financing evidence was not to be counted twice. Score unchanged.",
+      "sources":[{"label":"Reuters — Nov 27 market context","url":"https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"},{"label":"Nvidia — Nov 17 results","url":"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"}]
+    },
+    {
+      "date":"2026-12-29","direction":"Worsening modestly","confidence":"Moderate",
+      "summary":"Latest scheduled daily watch reported accelerating hyperscaler spending and higher Treasury yields, without broad verified AI-profitability gains. Weekly index remains 4.64.",
+      "details":"Reported Reuters/Goldman Sachs forecast: 2027 hyperscaler capex +50% to $1.2T versus $800B estimated in 2026; forecast, not realized expenditure. The report also cited US 10-year yields above 5% and a roughly 2% rebound in South Korean and Taiwanese AI-led equities as counterevidence. Exact source URLs are unavailable from the recovered report. Intervening daily entries were not recovered; this is not a complete daily archive.",
+      "sources":[]
+    }
+  ],
+  "comparison":{
+    "rows":[
+      {"indicator":"Speculative valuations","historical":"Extreme valuations across many internet stocks","current":"Elevated in selected companies; some reported infrastructure multiples below historical average"},
+      {"indicator":"Established profitability","historical":"Often absent among speculative issuers","current":"Substantial at major suppliers and platform firms; incremental AI ROI remains uncertain"},
+      {"indicator":"Infrastructure spending","historical":"Aggressive telecom buildout and overcapacity","current":"Aggressive data-center expansion; widespread overcapacity is not established"},
+      {"indicator":"Financing vulnerability","historical":"Debt-funded buildout and refinancing stress","current":"Increasing concern about debt, funding costs and returns"},
+      {"indicator":"Market sentiment","historical":"Sharp rotation away from growth","current":"Pronounced reported growth-to-value rotation"},
+      {"indicator":"Technology adoption","historical":"Internet demand continued after the bust","current":"AI demand may continue growing even if investment returns disappoint"}
+    ],
+    "conclusion":"The telecom bust is the stronger structural analogy: genuine technology adoption can coexist with losses on overbuilt or poorly financed infrastructure. The dot-com parallel is most relevant to speculative valuations and equity rotation. Neither implies a predetermined outcome."
+  },
+  "methodology":{
+    "overview":"0 is extreme relative collapse risk; 5 is the agreed November 21, 2026 reference anchor; 10 is strongest relative stability/growth. Lower readings reflect increasing relative risk. The index is subjective and not a calibrated probability.",
+    "definition":"A collapse means a broad, sustained AI-sector repricing accompanied by material deterioration in investment, financing or earnings expectations, rather than an ordinary correction. Working horizon: 12–24 months.",
+    "formula":"Rate new evidence in each of the six dimensions from −2 to +2. Contribution = weight ÷ 100 × rating × 0.25. Sum contributions, add to previous displayed score, clamp to 0–10 and round half-up to two decimals. Weekly adjustment can be at most ±0.50. Daily research never by itself changes the weekly score.",
+    "confidence":"Record the quality, freshness, comparability and breadth of evidence and counterevidence. Treat missing data neutrally, avoid double-counting news or correlated signals, and retain explicit confidence limitations.",
+    "provenance":"Nov 21, Nov 24 and Nov 29 are verified against the saved tracker ledger. Dec 6, Dec 13 and Dec 20 scores were recovered from prior report history without complete original calculations; Dec 27 is the corrected calculation from the scheduled review and remains provisional. Daily entries on Nov 28 and Dec 29 are recovered; other days are missing. Source links appear only where recovered; December reported claims are not independently reverified here."
+  }
+}
